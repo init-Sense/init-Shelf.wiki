@@ -1,0 +1,1 @@
+[Riunione del 4 giugno](https://github.com/init-Sense/init-Shelf/wiki/4-giugno-2025)
